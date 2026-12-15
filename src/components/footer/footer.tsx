@@ -15,7 +15,7 @@ function Footer() {
 
 				<ul className="site-footer__links">
 					<li>
-						<a href={profile.email} target="_blank" rel="noreferrer">
+						<a href={`mailto:${profile.email}`}>
 							e-mail
 						</a>
 					</li>

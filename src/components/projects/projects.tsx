@@ -10,8 +10,7 @@ function Projects() {
           <div className="project-card" key={index}>
             <h3>{project.name}</h3>
             <p>{project.subtitle}</p>
-            <p>{project.about}</p>
-            <p>{project.image}</p>
+            {project.image && <img src={project.image} alt={project.imageAlt ?? project.name} />}
             <button>Ver Mais</button>
           </div>
         ))}

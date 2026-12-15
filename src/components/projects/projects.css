@@ -61,3 +61,10 @@
   flex-wrap: wrap;
   gap: 40px;
 }
+
+.project-card img {
+  display: block;
+  height: auto;
+  max-width: 100%;
+  width: 910px;
+}

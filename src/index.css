@@ -7,6 +7,7 @@
   --surface: #f5f2e3;
   --border: #e2ddc8;
   --border-strong: #cfc9b0;
+  --button-color: ;
   --code-bg: #f5f2e3;
   --accent: #5f6e33;
   --accent-bg: rgba(95, 110, 51, 0.1);
@@ -52,6 +53,7 @@
   --surface: #1c1c15;
   --border: #2c2c22;
   --border-strong: #3f3f30;
+  --button-color: ;
   --code-bg: #1c1c15;
   --accent: #b5c17f;
   --accent-bg: rgba(181, 193, 127, 0.12);

@@ -122,7 +122,7 @@ function Hero() {
 					<h1>
 						Desenvolvedor
 						<br />
-						Junior - Nicolas
+						Web - Nicolas
 						<br />
 						Letti
 						<span className="title-dot">.</span>

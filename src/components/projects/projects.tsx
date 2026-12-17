@@ -8,10 +8,13 @@ function Projects() {
       <div className="div">
         {projects.map((project, index) => (
           <div className="project-card" key={index}>
-            <h3>{project.name}</h3>
-            <p>{project.subtitle}</p>
+            <div className="project-card__header">
+              <h3>{project.name}</h3>
+              <button type="button" className="btn btn--outline btn--sm">Ver Mais</button>
+            </div>
+            <p className="project-card__label">{project.label}</p>
+            <p className="project-card__description">{project.subtitle}</p>
             {project.image && <img src={project.image} alt={project.imageAlt ?? project.name} />}
-            <button>Ver Mais</button>
           </div>
         ))}
       </div>

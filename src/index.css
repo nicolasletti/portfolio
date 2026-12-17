@@ -155,3 +155,45 @@ code {
 .skip-link:focus {
   top: 12px;
 }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 5px 15px;
+  border: 1px solid transparent;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+}
+
+/* Preenchido */
+.btn--primary {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
+.btn--primary:hover {
+  background: color-mix(in srgb, var(--accent) 85%, var(--text-h));
+}
+
+/* Só com borda */
+.btn--outline {
+  background: transparent;
+  border-color: var(--border-strong);
+  color: var(--text-h);
+}
+
+.btn--outline:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+/* Tamanho pequeno */
+.btn--sm {
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  line-height: 1.2;
+}

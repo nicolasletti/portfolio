@@ -62,8 +62,39 @@
   gap: 40px;
 }
 
+.project-card {
+  max-width: 910px; /* largura de tudo no card: título, descrição e imagem */
+}
+
+.project-card__header {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.project-card__header .btn {
+  flex-shrink: 0;
+}
+
+.project-card + .project-card {
+  margin-top: 96px;
+}
+
+.project-card__label {
+  color: var(--text-muted);
+  font-family: var(--mono);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.project-card__description {
+  margin-top: 10px;
+}
+
 .project-card img {
   display: block;
+  margin-top: 20px;
   height: auto;
   max-width: 100%;
   width: 910px;

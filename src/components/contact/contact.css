@@ -1,0 +1,16 @@
+.contact-section {
+  margin: 0 auto;
+  max-width: var(--content-width);
+  padding: 96px var(--gutter);
+}
+
+.contact-section h2 {
+  max-width: 14ch;      /* força a quebra em várias linhas, como na imagem */
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+}
+
+.contact-section__text {
+  color: var(--text-muted);
+  margin: 24px 0 32px;
+  max-width: 48ch;
+}

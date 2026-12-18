@@ -16,7 +16,7 @@ export const projects: Project[] = [
     subtitle: 'Sistema web de apoio à triagem da Síndrome do X Frágil, desenvolvido para auxiliar profissionais da saúde na avaliação de indicadores clínicos e no encaminhamento para investigação genética.',
     image: '/saude-maix-home.png',
     stack: ['JavaScript', 'HTML', 'CSS', 'Python'],
-    demoUrl: 'https://nicolasletti.github.io/Projeto-Saude-Maix/',
+    demoUrl: 'https://github.com/nicolasletti/Projeto-Saude-Maix',
   },
   {
     repo: 'Confere-Notas-Fiscais',

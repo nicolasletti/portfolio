@@ -4,6 +4,7 @@ import About from './components/about/about'
 import Projects from './components/projects/projects'
 import Footer from './components/footer/footer'
 import Contact from './components/contact/contact'
+import { Analytics } from "@vercel/analytics/next"
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <About />
         <Projects />
         <Contact />
+        <Analytics/>
       </main>
       <Footer />
     </>
